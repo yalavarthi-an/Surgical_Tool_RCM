@@ -1,5 +1,13 @@
 # Surgical_Tool_RCM
 
+<p align="center">
+  <img src="images/full-assembly.png" alt="Full SolidWorks assembly of the 3-DOF parallel RCM forceps wrist" width="320">
+</p>
+
+<p align="center">
+  <em>Figure 1 &mdash; Complete SolidWorks assembly: cylindrical instrument shaft (bottom), three prismatic actuator rods rising vertically, the 3-RSR parallel wrist at the top, and the surgical-tool axis projecting upward through the moving platform.</em>
+</p>
+
 **3-DOF Parallel RCM Surgical Forceps Wrist — CAD replica and kinematic study.**
 
 A SolidWorks reconstruction and full kinematic analysis of a back-drivable, parallel-actuated robotic forceps wrist designed for minimally invasive surgery. Built as Project 1 for Northeastern University's **ME5250 — Mechanisms and Robotic Manipulation (Fall 2025)**.
@@ -21,18 +29,6 @@ All credit for the **original mechanism architecture, kinematic decomposition, w
 3. **Motion-study videos** I produced from the CAD assembly to visualize the mechanism through its full range of motion.
 
 The PDF of the original IEEE paper is **not redistributed** in this repository, per IEEE copyright policy. Please access the paper through the IEEE Xplore link above.
-
----
-
-## CAD Overview
-
-<p align="center">
-  <img src="images/full-assembly.png" alt="Full SolidWorks assembly of the 3-DOF parallel RCM forceps wrist" width="320">
-</p>
-
-<p align="center">
-  <em>Figure 1 &mdash; Complete SolidWorks assembly: cylindrical instrument shaft (bottom), three prismatic actuator rods rising vertically, the 3-RSR parallel wrist at the top, and the surgical-tool axis projecting upward through the moving platform.</em>
-</p>
 
 ---
 
