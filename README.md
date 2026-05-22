@@ -24,6 +24,18 @@ The PDF of the original IEEE paper is **not redistributed** in this repository, 
 
 ---
 
+## CAD Overview
+
+<p align="center">
+  <img src="images/full-assembly.png" alt="Full SolidWorks assembly of the 3-DOF parallel RCM forceps wrist" width="320">
+</p>
+
+<p align="center">
+  <em>Figure 1 &mdash; Complete SolidWorks assembly: cylindrical instrument shaft (bottom), three prismatic actuator rods rising vertically, the 3-RSR parallel wrist at the top, and the surgical-tool axis projecting upward through the moving platform.</em>
+</p>
+
+---
+
 ## Final Assembly — Motion Study Video
 
 <video src="CAD_Design/final-assembly.mp4" controls width="720">
@@ -57,7 +69,23 @@ The mechanism consists of **three identical serial kinematic chains**, each foll
 - **Platform geometry.** The lower (base) platform houses three motor mounts and revolute pivot points. The upper platform is the surgical-tool interface where pitch, yaw, and radial translation occur.
 - **Spherical joints.** Located at the mechanism's center, these provide 3 DOF per chain while maintaining the 120° symmetry.
 
+<p align="center">
+  <img src="images/rsr-chain.png" alt="Close-up of one RSR chain showing the upper revolute joint, upper link, central spherical-joint body, and lower revolute joint" width="320">
+</p>
+
+<p align="center">
+  <em>Figure 2 &mdash; Close-up of a single <strong>R&ndash;S&ndash;R</strong> serial chain. From top to bottom: the upper revolute joint at the moving platform, the upper revolute link, the central spherical-joint body (3 DOF), and the lower revolute joint anchored to the actuated PRR stage. Three of these chains, spaced 120&deg; apart, form the parallel wrist.</em>
+</p>
+
 The CAD assembly accurately represents the working mechanism with full degrees of freedom. I verified that each link can articulate through its complete range without self-intersection or interference.
+
+<p align="center">
+  <img src="images/prr-actuator.png" alt="Side view of one prismatic actuator rod with the upper revolute link attached at the top" width="240">
+</p>
+
+<p align="center">
+  <em>Figure 3 &mdash; Side view of one <strong>PRR</strong> linear-actuator stage: the prismatic push&ndash;pull rod (the <strong>P</strong>) routed through the instrument shaft, terminating in a revolute joint (the first <strong>R</strong>) that drives the lower link of its corresponding RSR chain. This is what makes extra-corporal actuation possible across the trocar.</em>
+</p>
 
 ---
 
