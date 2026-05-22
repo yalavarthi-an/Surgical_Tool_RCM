@@ -1,0 +1,14 @@
+# PDFs (copyrighted source paper + coursework deliverables kept local-only)
+*.pdf
+
+# SolidWorks scratch / lock / backup files
+*.bak
+~$*
+*.SLDPRT.bak
+*.SLDASM.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
